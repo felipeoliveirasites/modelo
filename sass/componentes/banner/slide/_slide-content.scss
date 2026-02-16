@@ -1,0 +1,50 @@
+/* Estilos do Conteúdo do Slide (Título, Texto, Botão) */
+@use '../../../base/cores' as *;
+
+.slide-content {
+    position: relative;
+    z-index: 3; /* Garante que o conteúdo fique por cima da imagem */
+    color: #fff;
+    padding: 00px;
+    border-radius: 8px;
+    z-index: 5;
+    //animation: varCor 8s ease-out 1s infinite alternate;
+    width: 100%;
+}
+
+
+
+
+.slide-content h1 {
+    font-size: 2rem;
+    text-shadow: 1px 1px 1px black;
+    padding: 8px 8px 0px 8px;
+    background-color: transparentize($corFundoDestaque, 0.8);
+    z-index: 5;
+    width: 100%;
+}
+
+.slide-content p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 1px black;
+    padding: 12px 8px;
+    background-color: transparentize($corFundoDestaque, 0.8);
+    width: 100%;
+}
+
+.slide-content .btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #ff6347; /* Cor de exemplo (laranja avermelhado) */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+     text-shadow: 1px 1px 1px black;
+}
+
+.slide-content .btn:hover {
+    background-color: #e5533d;
+}

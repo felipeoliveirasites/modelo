@@ -1,0 +1,49 @@
+
+
+// base/_root.sass
+@use 'variables' as variables;
+@use 'cores' as *;
+
+
+
+:root{ 
+  //Paleta de Cores Nominal
+  --creme: #{$creme};
+  --marrom-escuro: #{$marrom-escuro};
+  --marrom-medio: #{$marrom-medio};
+  --vermelho-rustico: #{$vermelho-rustico};
+  --vermelho-claro: #{$vermelho-claro};
+  // * neutras *
+  --preto: #{$preto};
+  --branco: #{$branco}; 
+  --cinza: #{$cinza}; // Cinza "Pedra Envelhecida"
+
+  //Paleta de Cores Funcional
+   /* fundo */
+  --corFundo: var(--creme);
+  --corFundoSecao: var(--marrom-medio);
+  --corFundoDestaque: var(--marrom-escuro);
+  --corFundoDestaqueHover: var(--marrom-escuro);
+  --corFundoSecundario: var(--cinza); /* neutro */
+
+  --corFundoBotao: var(--vermelho-claro);
+  --corFundoBotaoHover: var(--vermelho-rustico);
+   
+
+  /* texto */
+  --corTexto: var(--preto);
+  --corTextoNeutro: var(--cinza);
+  --corTextoHover: var(--corFundoDestaque);
+  --corTextoSecao: var(--creme);
+  --corTextoDestaque: var(--branco);
+  --corTextoSecundario: var(--preto);
+
+  --corTextoBotao: var(--creme);
+  --corTextoBotaoHover: var(--branco);
+  
+
+  // Tipografia
+  --Fonte-destaque: #{variables.$Fonte-destaque};
+  --Fonte-titulo: #{variables.$Fonte-titulo};
+  --Fonte-corpo: #{variables.$Fonte-corpo};
+}

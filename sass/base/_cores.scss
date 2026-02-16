@@ -1,0 +1,34 @@
+// Paleta rústica e acolhedora para Pizzaria Armagedom
+
+//Cores Pricipais Nominais
+$marrom-escuro: #3b2f2f;
+$marrom-medio: #7a5c41;
+$creme: #fdf5e6;
+$vermelho-rustico: #b33a3a;
+$vermelho-claro: #e45a3d;
+
+//Cores Neutras Nominais
+$preto: #1c1c1c;
+$branco: #fff; 
+$cinza: #8a857b; // Cinza "Pedra Envelhecida"
+
+/* Variáveis de cor */
+//Fundo Cor Funcional
+$corFundo: $creme; //creme  
+$corFundoSecao: $marrom-medio; // marrom-medio
+$corFundoDestaque: $marrom-escuro; // marrom-escuro
+$corFundoSecundario: $cinza; // cinza *neutra*
+
+$corFundoBotao: $vermelho-claro; //vermelho-claro
+$corFundoBotaoHover: $vermelho-rustico; // vermelho rustico
+
+//Texto Cor Funcional 
+$corTexto: $preto; //preto * Neutra * 
+$corTextoSecao: $creme; //creme 
+$corTextoDestaque: $branco; // branco * Neutra *
+$corTextoSecundario: $preto; // preto * Para legendas e subtítulos *
+
+$corTextoBotao:  $branco; //creme
+$corTextoBotaoHover: $branco; // branco
+
+

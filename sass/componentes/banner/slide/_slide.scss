@@ -1,0 +1,70 @@
+
+/* Estilos de Cada Slide */
+@use './mixins' as *;
+@use '../../../base/cores' as *;
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0; /* Começa todos os slides transparentes */
+    transition: opacity 1s ease-in-out; /* Adiciona uma transição suave de opacidade */
+    z-index: 1; /* Garante que os slides fiquem abaixo dos botões de navegação */
+    display: flex;
+    align-items: top; /* Centraliza o conteúdo verticalmente */
+    justify-content: center; /* Centraliza o conteúdo horizontalmente */
+    text-align: center;
+    /* transform: translateX(-16%); */
+    /* margin: auto; */
+    background-color: var(--corFundoDestaque);
+
+        .img.peca {
+        @include slide-img("../img/medio/destaque-peca.webp")
+        }
+
+
+        .img.cardapio {
+        @include slide-img("../img/medio/destaque-cardapio.webp");
+        }
+
+        .img.conheca {
+        @include slide-img("../img/medio/destaque-conheca.webp");
+        }   
+        
+        /* .img::before{
+          position: absolute;
+          top: 0;
+          left: 0;
+          content: "";
+          width: 100%;
+          height: 100%;
+          background-color: transparentize($corFundoBotaoHover, 0.9);
+          z-index: 2;
+        } */
+        }
+     
+
+
+.slide.active {
+   
+    opacity: 1; /* O slide com a classe 'active' fica visível */
+    z-index: 2; /* Fica por cima dos outros slides */
+    /* transform: translateX(-16%); */
+}
+
+
+/*  */
+
+
+
+/* Tablet (a partir de 768px) */
+@media (min-width: 768px) {
+  /* estilos para tablets */
+}
+
+/* Desktop (a partir de 1024px) */
+@media (min-width: 1024px) {
+  /* estilos para desktops e telas maiores */
+}

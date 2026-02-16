@@ -1,0 +1,28 @@
+// scss/utils/_mixins.scss
+
+@mixin slide-img($imagem-url) {
+  position: absolute;
+        top: 0;
+        left: 0;
+
+  background-color: rgb(141, 33, 33);
+  background-image: url($imagem-url);
+  background-size: cover;
+  background-position: 80% 80%;
+  background-size: cover;
+  background-repeat: no-repeat;
+ // transform-origin: 80%;
+
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+  
+  filter: contrast(1.02) saturate(1.04) brightness(90%);
+}
+
+
+
+  
+        
+
+// Você pode adicionar outros mixins aqui no futuro...

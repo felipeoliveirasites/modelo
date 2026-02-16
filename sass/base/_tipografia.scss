@@ -1,0 +1,21 @@
+// Fontes
+
+/* | Papel             | Fonte | Sensação                       |
+| ----------------- | ----- | ------------------------------ |
+| **Títulos**       | Unna  | Tradicional, rústico, elegante |
+| **Textos longos** | Karla | Limpo, acolhedor, moderno      | */
+
+
+$fonte-titulo: 'Unna', serif;
+$fonte-texto: 'Karla', sans-serif;
+
+
+body {
+  font-family: $fonte-texto;
+}
+
+h1, h2, h3, h4 {
+  font-family: $fonte-titulo;
+  font-weight: 700;
+  line-height: 1.2;
+}

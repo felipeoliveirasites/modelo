@@ -1,0 +1,51 @@
+.header {
+  background-color: var(--corFundoDestaque);
+  color: var(--corTextoDestaque);
+  padding: 0.4rem 1rem ;
+  position: sticky;
+  height: 55px;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+  align-items: center;
+  animation: varCor 8s ease-out 1s infinite alternate;
+  //animation: name duration timing-function delay iteration-count direction fill-mode;
+  transition: 1s ease;
+}
+
+.header.scrolled {
+  //background-color: #333; /* Cor que você quer que apareça ao rolar */
+  height: 40px;
+  animation: none;
+}
+
+.header.scrolled #btnMenu {
+  max-width: 70px!important;
+}
+
+.header.scrolled .logo {
+  max-width: 70px!important;
+  animation: none;
+}
+
+
+@keyframes varCor {
+  
+  25%{
+background-color:  var(--marrom-escuro);
+  }
+  50%{
+background-color:  var(--marrom-medio);
+  }
+  75%{
+background-color:  var(--vermelho-rustico);
+  }
+
+  100%{
+background-color:  var(--preto);
+  }
+}
+

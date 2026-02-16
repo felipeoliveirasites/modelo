@@ -1,0 +1,91 @@
+@use "../../base/cores" as *;
+
+//nav
+.menu-lateral {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 75%;
+  max-width: 300px;
+  height: 100vh;
+  background-color: var(--corFundo);
+  color: var(--corTexto);
+  box-shadow: -4px 0 10px rgba(0, 0, 0, 0.3);
+  transition: right .4s ease;
+  padding: 2rem 1.5rem;
+  z-index: 20;
+  border-left: 8px solid var(--corFundo);
+  background-color: darken($corFundoBotaoHover, 10%); 
+  
+  button { // X
+    background: none;
+    border: none;
+    font-size: 3rem;
+    padding: 5px;
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    cursor: pointer;
+    color: var(--corFundo);
+    z-index: 40;
+    
+    &:hover{
+       color: var(--corFundoDestaqueHover);
+       /* color: #000; */
+    }
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+
+    li {
+      margin: 1.5rem 0;
+      background-color: var(--corFundoBotao);
+      padding: 5px 8px;
+      border-radius: 5px 20px 20px 5px;
+      transition: background-color .3s ease-out;
+
+      &:hover{
+       background-color: var(--corFundoDestaqueHover);
+
+      }
+
+      a {
+        text-decoration: none;
+        color: var(--corTextoDestaque);
+        font-size: 1.3rem;
+        font-weight: bolder;
+        display: block;
+        text-shadow: 2px 1px 8px var(--corFundoBotao);
+        text-decoration: underline;
+
+        &:hover {
+         text-decoration: none;
+        }
+      }
+    }
+  }
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(31, 31, 31, 0.5);
+  opacity: 1;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  z-index: 12;
+}
+
+.menu-lateral.ativo {
+  right: 0;
+}
+
+.overlay.ativo {
+  opacity: 1;
+  visibility: visible;
+}

@@ -1,0 +1,20 @@
+/* Estilos Gerais do Slider */
+.slider-container {
+    position: relative; /* Essencial para posicionar os slides, botões e pontos */
+    width: 100%;
+    max-width: 950px;
+    //width: 80%;
+    height: 80vh;
+    min-height: 320px;
+    /* Ajuste a altura conforme sua preferência, ou remova se for usar apenas a altura da imagem */
+    overflow: hidden; /* Garante que os slides que não estão visíveis fiquem escondidos */
+    border-radius: 5px;
+   
+    display: flex;
+    flex-flow: row-reverse wrap;
+    justify-content: center;
+    z-index: 0;
+    margin: auto;
+    background-color: var(--corFundoDestaque);
+    margin: 10px 0px 0px 0px;
+}

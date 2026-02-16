@@ -1,0 +1,28 @@
+.categorias-cardapio {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.categorias-cardapio button {
+  background-color: var(--marrom-medio);
+  color: var(--branco);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.categorias-cardapio button:hover {
+  background-color: var(--vermelho-rustico);
+}
+
+@media (min-width: 768px) {
+ 
+  .categorias-cardapio {
+    justify-content: center;
+  }
+}

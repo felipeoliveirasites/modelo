@@ -1,0 +1,46 @@
+/* Estilos dos Botões de Navegação (Setas) */
+.nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    border: none;
+    padding: 15px;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 10;
+    transition: background-color 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.nav-btn.prev {
+    left: 20px;
+     border-radius: 5px 0 0 5px;
+   
+}
+
+.nav-btn.next {
+    right: 20px;
+   
+     border-radius: 0 5px 5px 0;
+}
+
+@media (max-width: 412px) {
+    .nav-btn{
+        padding: .85px;
+        font-size: 1rem!important;
+        top: 88%;
+        //bottom: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-btn{
+    padding: 10px;
+    font-size: 1.6rem;
+}
+}

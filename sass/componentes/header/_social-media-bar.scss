@@ -1,0 +1,99 @@
+/* Estilos para o header que engloba tudo */
+
+
+
+/* Estilos para a barra de redes sociais que rola para fora da tela */
+.social-media-bar {
+  background-color: var(--corFundoBotao);
+  padding: 0px 10px 2px 0px;
+  width: 100%;
+  text-align: right;
+  z-index: 5;
+  height: fit-content;
+  height: 27px;
+  overflow: visible;
+  transition: opacity 0.3s ease-in-out; 
+  z-index: 800;
+  display: flex;
+align-items: center;
+justify-content:center ;
+  //animation: varCor 8s ease-out 1s infinite alternate;
+    ul{
+    list-style-type: none;
+    display: flex;
+    position: relative;
+    gap: 30px;
+}
+
+ul li{
+    width: 20px;
+    height: 20px;
+
+    background-color: var(--cor1);
+    color: #fff;
+    box-shadow: 0px 4px 2px #00000055;
+    border-radius: 6px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    
+
+    transition: .2s;
+}
+
+ul li:hover{
+    width: 75px;
+    max-width: 70px;
+}
+
+ul li span {
+    position: absolute;
+}
+
+ul li .icon{
+    color: #fff;
+    font-size: .8em;
+    transition: .2s;
+    display: flex;
+    align-items: top;
+    justify-content: center;
+}
+
+ul li .text{
+    color: #fff;
+    font-size: 10px;
+    transform: scale(0);
+    transition: .2s;
+    transition-delay: .1s;
+}
+
+ul li:hover .text {
+    transform: scale(1);
+   
+}
+
+ul li:hover .icon{
+    transform: scale(0);
+   
+}
+
+ul li::before {
+    content: "";
+    position: absolute;
+    background-image: linear-gradient(45deg, var(--cor1), var(--cor2));
+   /*  background-color: var(--cor1); */
+    inset: 0;
+    opacity: 0;
+    border-radius: 6px;
+}
+
+ul li:hover::before{
+    opacity: 1;
+}
+
+}
+
+

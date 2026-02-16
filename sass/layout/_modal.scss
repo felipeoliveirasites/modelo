@@ -1,0 +1,70 @@
+/* ===== Modal Preview ===== */
+.modal {
+  display: none; /* Escondido por padrão */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: var(--corFundoSecao);
+  border-radius: 1rem;
+  max-width: 400px;
+  width: 90%;
+  overflow: hidden;
+  position: relative;
+  animation: fadeInScale 0.3s ease;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--corTextoDestaque);
+}
+
+.modal-imagem img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.modal-info {
+  padding: 1rem;
+  text-align: left;
+}
+
+.modal-info h3 {
+  font-family: var(--Fonte-titulo);
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: var(--corTextoDestaque);
+}
+
+.modal-info p {
+  font-family: var(--Fonte-corpo);
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+  color: var(--corTextoSecao);
+}
+
+.modal-info .modal-preco {
+  font-family: var(--Fonte-destaque);
+  font-size: 1.1rem;
+  color: var(--vermelho-rustico);
+  font-weight: bold;
+}
+
+/* Animação */
+@keyframes fadeInScale {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}

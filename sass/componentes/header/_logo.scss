@@ -1,0 +1,62 @@
+/* .logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+} */
+
+/* SCSS para estilizar o logo */
+
+.logo {
+  // Estilo padrão para mobile
+  max-width: 100%; 
+  height: auto;
+  width: 80px; /* Largura para a versão mobile */
+  background-color: var(--corFundoDestaque);
+  padding: 0px 7px 7px 7px;
+  border-radius: 8px;
+  animation: varCor 8s ease-out 1s infinite alternate;
+  box-sizing: border-box;
+  transition: .8s;
+}
+
+// Media Query para Tablet
+@media (min-width: 768px) {
+  .logo {
+    width: 180px; /* Largura para a versão tablet */
+  }
+}
+
+// Media Query para Desktop
+@media (min-width: 1024px) {
+  .logo {
+    width: 250px; /* Largura para a versão desktop */
+  }
+}
+
+/* Para Desktop (versão horizontal)
+
+Tamanho ideal: 250px a 400px de largura por 70px a 100px de altura. 
+Proporção: 4:1 (por exemplo, 400px de largura por 100px de altura).
+*/
+
+/* Tamanho ideal para Tablet: 
+
+Proporção para Tablet: 2:1 ou 3:1.
+120px a 180px de largura por 60px a 80px de altura. */
+
+/* Para Mobile (versão vertical ou quadrada)
+
+Proporção para Mobile: 1:1 (quadrado).
+Tamanho ideal: 100px a 160px (em ambos os lados, para um formato quadrado).
+
+Melhor formato: SVG ou PNG com fundo transparente. */
+
+/* Favicon
+Tamanho ideal: 16px x 16px ou 32px x 32px.
+
+Proporção: 1:1 (quadrado).
+
+Melhor formato: ICO ou PNG.
+
+O favicon é aquele ícone pequenininho que aparece na aba do navegador. É uma versão simplificada do seu logo e é essencial para o reconhecimento da marca. */
+
+/* Além dos tamanhos, o peso do arquivo é fundamental para a velocidade de carregamento do site. Mantenha os arquivos do seu logo com menos de 200 KB. Sites lentos fazem o cliente desistir e, no seu ramo, a agilidade na hora de fazer o pedido é tudo! */

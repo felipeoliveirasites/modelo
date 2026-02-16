@@ -1,0 +1,12 @@
+@use 'header';
+@use 'cardapio';
+@use 'banner';
+//@forward 'logo';
+//@forward 'banner';
+//@forward 'nav';
+@forward 'btn-whatsapp';
+//@forward 'categorias-cardapio';
+@forward 'lista-promocoes';
+//@forward 'itens-cardapio';
+@forward 'contatos';
+

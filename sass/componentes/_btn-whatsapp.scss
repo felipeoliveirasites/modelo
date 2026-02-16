@@ -1,0 +1,14 @@
+.btn-whatsapp {
+  display: inline-block;
+  background-color: var(--vermelho-rustico);
+  color: var(--branco);
+  padding: 0.75rem 1.5rem;
+  border-radius: 5px;
+  margin-top: 1rem;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn-whatsapp:hover {
+  background-color: var(--vermelho-claro);
+}
